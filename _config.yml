@@ -46,7 +46,7 @@ additional_links:
 
 # About Section
 # about_title: About Me
-about_profile_image: images/createdByAI.png
+about_profile_image: images/photo.jpg
 about_content: | # this will include new lines to allow paragraphs
   Hi, I'm a postdoctoral researcher dedicated to identifying drug targets through bioinformatics. 
   
@@ -113,7 +113,7 @@ content:
 
 # Footer
 footer_show_references: true
-references_title: <b>Hello World !</b>
+references_title: <b>Hello World!</b>
 
 # Build settings
 remote_theme: sproogen/resume-theme
